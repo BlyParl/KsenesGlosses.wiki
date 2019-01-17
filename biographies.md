@@ -1,0 +1,1 @@
+[CVs](https://github.com/BlyParl/KsenesGlosses/blob/master/cv_merged.pdf)
